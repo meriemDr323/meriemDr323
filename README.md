@@ -38,3 +38,7 @@ Java, PHP, Laravel, Spring Boot, React, JavaFX, .NET, MySQL, SQL Server, Firebas
 ## GitHub stats
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=meriemDr323&show_icons=true&theme=tokyonight)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=meriemDr323&layout=compact&theme=tokyonight)
+
+## Contribution activity
+
+![Contribution snake](https://raw.githubusercontent.com/meriemDr323/meriemDr323/output/github-contribution-grid-snake.svg)
