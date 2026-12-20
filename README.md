@@ -59,8 +59,8 @@ Fifth-year **Software Engineering student at EMSI** in Casablanca, focused on di
 ## 🐍 Contribution Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meriemDr323/meriemDr323/output/github-contribution-grid-snake-dark.svg?v=20261220">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/meriemDr323/meriemDr323/output/github-contribution-grid-snake.svg?v=20261220">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meriemDr323/meriemDr323/refs/heads/output/github-contribution-grid-snake-dark.svg?v=20261220">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/meriemDr323/meriemDr323/refs/heads/output/github-contribution-grid-snake.svg?v=20261220">
 </picture>
 
 ## 🤝 Let's Connect
